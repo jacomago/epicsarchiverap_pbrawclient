@@ -6,10 +6,10 @@
 
     <name>EPICS Archiver Appliance PB client</name>
     <description>EPICS Archiver Appliance Protocol Buffers client library</description>
-    <groupId>org.epics</groupId>
+    <groupId>io.github.jacomago</groupId>
     <artifactId>pbrawclient</artifactId>
     <version>0.2.3-SNAPSHOT</version>
-    <url>https://github.com/archiver-appliance/epicsarchiverap_pbrawclient</url>
+    <url>https://github.com/jacomago/epicsarchiverap_pbrawclient</url>
 
     <licenses>
         <license>
@@ -20,9 +20,9 @@
     </licenses>
 
     <scm>
-        <connection>scm:git:git://github.com/archiver-appliance/epicsarchiverap_pbrawclient.git</connection>
-        <developerConnection>scm:git:git://github.com/archiver-appliance/epicsarchiverap_pbrawclient.git</developerConnection>
-        <url>https://github.com/archiver-appliance/epicsarchiverap_pbrawclient/tree/master</url>
+        <connection>scm:git:git://github.com/jacomago/epicsarchiverap_pbrawclient.git</connection>
+        <developerConnection>scm:git:git://github.com/jacomago/epicsarchiverap_pbrawclient.git</developerConnection>
+        <url>https://github.com/jacomago/epicsarchiverap_pbrawclient/tree/master</url>
         <tag>HEAD</tag>
     </scm>
 
